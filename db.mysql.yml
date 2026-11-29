@@ -8,6 +8,7 @@ services:
     command: >
                 --character-set-server=utf8mb4
                 --collation-server=utf8mb4_bin
+                --innodb_redo_log_capacity=204857600
                 --skip-log-bin
     environment:
       MYSQL_ROOT_PASSWORD: "m@0dl3ing"
